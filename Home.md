@@ -58,7 +58,7 @@ COMLAND (1986-2001) | `db='comland86'` | Commercial Landings (1986-2001) - like 
 ### GUIs too gooey?
 Some people love to be able to select options from lists, while others hate any attempt at a GUI ("Graphical User Interface").  Which side of this argument you're on is often determined by your level of familiarity with the data and its structure.
 
-####Pro-GUI
+#### Pro-GUI
 For folks who don't know R, are doing one-off extractions, or just like GUIs, one is generally available.  For example, just typing `giddyup()` will bring up the first box below, and the user will be walked through the sequential steps of:
 
   1. selecting a datasource, 
@@ -75,7 +75,7 @@ If you want to get fancy, you can type something like `giddyup(db='chid')` to fa
 
 A bonus for working with the GUI is that since filtering occurs between each selection, you should never be able to choose options for which no data exists. The downside is that the filtering can be slow with huge datasets.
 
-####Anti-GUI
+#### Anti-GUI
 A good reason for not liking GUIs is that they interfere with embedding code in scripts.  For this reason, everything that can be done with the GUI can also be done without it, providing you are familiar enough with the data to do it properly.  For example, you might want to create a script that loops through a bunch of species or strata or something, and process data in bulk.  Pointing and clicking to accomplish this would be infuriating for this.
 
 The script below extracts data, filters it for only the catches of American Plaice, that took place from 2000 on within "mySpecialPolygon.shp", and provides us with the average speed of the tow and the average number of Plaice caught by year.  I don't know why you'd ever want to do this particular analytic, but the point is you can!
