@@ -61,4 +61,3 @@ This function facilitates QC'ing the data.  The Mar.datawrangling package has aw
 
 Not all orphans are bad, or unexected, though.  For example, this check will find that many records in the species table of the RV survey have never actually been caught.  This is because the species table is a lookup table - we have not caught all of the species that we could possibly encounter, but that doesn't mean that having such exotic species available in the list is wrong.
 
-### [Next Steps](NextSteps.md)

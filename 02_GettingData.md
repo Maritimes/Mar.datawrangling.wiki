@@ -78,12 +78,3 @@ The data in the example above was extracted 45 days ago.  If you know that new d
 get_data('rv', data.dir ="/some/folder", force.extract = TRUE) 
 ```
 This will overwrite your local copies of the data.
-
-## Additional Information
-
-* [Extracting/Loading Data](get_data.md)
-* [Filtering Data](filtering.md)
-* [Handy Tricks](HandyTricks.md)
-* [Next Steps](NextSteps.md)
-* [Under the Hood](UnderTheHood.md)
-    

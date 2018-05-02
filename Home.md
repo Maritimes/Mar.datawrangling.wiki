@@ -64,10 +64,3 @@ Reloading installed Mar.datawrangling
 ```
 (If you don't already have it, this package will also install the more general-purpose [Maritimes/Mar.utils package](https://github.com/Maritimes/Mar.utils/wiki/home).)
 
-## Additional Information
-
-* [Extracting/Loading Data](02_GettingData.md)
-* [Filtering Data](03_FilteringData.md)
-* [Handy Tricks](04_HandyTricks.md)
-* [Next Steps](05_NextSteps.md)
-* [Under the Hood](06_UnderTheHood.md)

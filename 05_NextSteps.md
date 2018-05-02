@@ -133,11 +133,4 @@ for (i in 1:length(spp)) doBySpp(spp[i])
  ---|---|---|
  ![2017 White Hake](images/nextsteps/white.png)  | ![2017 Red Hake](images/nextsteps/red.png)  |![2017 Silver Hake](images/nextsteps/silver.png)  |
  
-## Additional Information
-
-* [Extracting/Loading Data](get_data.md)
-* [Filtering Data](filtering.md)
-* [Handy Tricks](HandyTricks.md)
-* [Next Steps](NextSteps.md)
-* [Under the Hood](UnderTheHood.md)
     

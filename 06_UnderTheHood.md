@@ -24,12 +24,3 @@ When the package is loaded (i.e. `library(Mar.datawrangling)` or `require(Mar.da
 * table_err_roracle - some records in the ISDB have weird characters in them, and the presence of these characters causes an error in roracle that prevents them from being extracted at all.  By identifying them, we can skip these records (n=2) during extraction.  These records are still extracted if you use rodbc.
 * joins - this stores all of the table relationships within a given db
 * filters - this determines the filters that are available for each db
-
-## Additional Information
-
-* [Extracting/Loading Data](get_data.md)
-* [Filtering Data](filtering.md)
-* [Handy Tricks](HandyTricks.md)
-* [Next Steps](NextSteps.md)
-* [Under the Hood](UnderTheHood.md)
-    

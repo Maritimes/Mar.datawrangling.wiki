@@ -54,12 +54,3 @@ GSMISSIONS = GSMISSIONS[GSMISSIONS$YEAR == 2017 & GSMISSIONS$SEASON == 'SUMMER',
 self_filter()
 
 ```
-
-## Additional Information
-
-* [Extracting/Loading Data](get_data.md)
-* [Filtering Data](filtering.md)
-* [Handy Tricks](HandyTricks.md)
-* [Next Steps](NextSteps.md)
-* [Under the Hood](UnderTheHood.md)
-    
