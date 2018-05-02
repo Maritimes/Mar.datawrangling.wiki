@@ -19,10 +19,7 @@ This function takes either a db identifier or a dataframe and a polygon (i.e. a 
 The script illustrates extracting and filtering data for the catches of American Plaice that took place from 2000 on within "mySpecialPolygon.shp".
 
 ```R
-get_data(db='rv', force.extract = T, 
-    fn.oracle.username="your.username", 
-    fn.oracle.password = "your.password", 
-    fn.oracle.dsn = "yourdsn")
+get_data(db='rv', data.dir)
 clip_by_poly(db='rv', clip.poly = "C:\GIS\mySpecialPolygon.shp")
 GSMISSIONS=GSMISSIONS[GSMISSIONS$YEAR>=2000,]
 GSSPECIES=GSSPECIES[GSSPECIES$CODE == 40,]
@@ -64,4 +61,4 @@ This function facilitates QC'ing the data.  The Mar.datawrangling package has aw
 
 Not all orphans are bad, or unexected, though.  For example, this check will find that many records in the species table of the RV survey have never actually been caught.  This is because the species table is a lookup table - we have not caught all of the species that we could possibly encounter, but that doesn't mean that having such exotic species available in the list is wrong.
 
-### [Next Step: Under the Hood](UnderTheHood.md)
+### [Next Steps](NextSteps.md)
