@@ -66,8 +66,8 @@ Reloading installed Mar.datawrangling
 
 ## Additional Information
 
-* [Extracting/Loading Data](get_data.md)
-* [Filtering Data](filtering.md)
-* [Handy Tricks](HandyTricks.md)
-* [Next Steps](NextSteps.md)
-* [Under the Hood](UnderTheHood.md)
+* [Extracting/Loading Data](02_GettingData.md)
+* [Filtering Data](03_FilteringData.md)
+* [Handy Tricks](04_HandyTricks.md)
+* [Next Steps](05_NextSteps.md)
+* [Under the Hood](06_UnderTheHood.md)
