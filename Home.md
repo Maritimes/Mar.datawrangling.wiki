@@ -50,6 +50,7 @@ Atlantic Salmon Enumeration Facility Database | `db='asef'` | Tagged salmon reco
 ### Installation
 In R, you first need to install the devtools package, then you can install this package directly from github.  In practice, this looks like:
 
+
 ```R
 library(devtools)
 install_github('Maritimes/Mar.datawrangling')
@@ -62,9 +63,6 @@ Reloading installed Mar.datawrangling
 > 
 ```
 (If you don't already have it, this package will also install the more general-purpose [Maritimes/Mar.utils package](https://github.com/Maritimes/Mar.utils/wiki/home).)
-
-That's it!
-Don't forget to `library(Mar.datawrangling)` to use it.
 
 ## Additional Information
 
