@@ -35,12 +35,12 @@ get_data_custom(db='rv', data.dir = data.dir, tables = c("GSWARPOUT","GSBOTTOMHY
 ```
 *Note that any tables extracted in this way are NOT filtered by `data_filter()` or `self_filter()`.*
 
-### Get Useful ISDB Fields - `get_isdbTripSet()`
+### Get Useful ISDB Fields - `get_isdb_trip_set()`
 
 This oddly-specific function takes a vector of FISHSET_IDs, and returns the corresponding trip and set number.  FISHSET_ID is a common identifier for the ISDB data, but it is not often used when describing the sets themselves.
 
 ```R
-> get_isdbTripSet(FS_ID=head(ISSETPROFILE_WIDE$FISHSET_ID), data.dir)
+> get_isdb_trip_set(FS_ID=head(ISSETPROFILE_WIDE$FISHSET_ID), data.dir)
   FISHSET_ID   TRIP_ID      TRIP SET_NO
 1  100284730 100099999 MM16-JB09      1
 2  100284731 100099999 MM16-JB09      2
