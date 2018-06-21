@@ -46,6 +46,9 @@ COMLAND (1967-1985) | `db='comland67'` | Commercial Landings (1967-1985) - like 
 COMLAND (1986-2001) | `db='comland86'` | Commercial Landings (1986-2001) - like MARFIS, but earlier.  This is separated from the 1967 - 1985 COMLAND data due to differences in the code tables.
 Stomach Database | `db='stomach'` | Stomach Contents Database
 Atlantic Salmon Enumeration Facility Database | `db='asef'` | Tagged salmon records at fishways
+Mesopelagic Database | `db='meso'` | Mesopelagic Database
+Mesopelagic Gully Database | `db='meso_gully'` | Mesopelagic Gully Database
+Juvenile Silver Hake Database | `db='juvesh'` | Juvenile Silver Hake  Database
 
 ### Installation
 In R, you first need to install the devtools package, then you can install this package directly from github.  In practice, this looks like:
